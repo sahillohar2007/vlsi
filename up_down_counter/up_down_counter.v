@@ -14,9 +14,9 @@ module up_down_counter(
         if (rst)
             count <= 3'b000;
         else if (up_down)
-            count <= count + 1'b1;
+            count <= count + 1;
         else
-            count <= count - 1'b1;
+            count <= count - 1;
     end
 
 endmodule
